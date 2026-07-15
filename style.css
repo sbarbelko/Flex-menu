@@ -7,6 +7,11 @@ html {
   font-size: 16px;
 }
 
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
 .navigation-bar {
   background-color: #262626;
   height: 100px;
@@ -19,16 +24,20 @@ html {
 .links {
   display: flex;
   gap: 30px;
+  text-transform: uppercase;
+}
+
+.links-text {
+  padding: 10px 20px;
 }
 
 .contact-link {
-  text-decoration: none;
-  color: inherit;
   border: 2px solid white;
   border-radius: 5px;
   padding: 10px 20px;
 }
 
-.contact-link:hover {
+.contact-link:hover,
+.links-text:hover {
   background-color: rgb(61, 61, 61);
 }
