@@ -22,11 +22,13 @@ a {
 
 .navigation-bar {
   background-color: #262626;
-  height: 100px;
+  min-height: 100px;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 20px;
   padding: 20px 40px;
+  flex-wrap: wrap;
 }
 
 .logo {
@@ -38,6 +40,7 @@ a {
   display: flex;
   gap: 30px;
   text-transform: uppercase;
+  flex-wrap: wrap;
 }
 
 .links-text {
@@ -58,4 +61,24 @@ a {
 .contact-link:hover,
 .links-text:hover {
   background-color: rgb(61, 61, 61);
+}
+
+@media screen and (max-width: 480px) {
+  .logo {
+    font-size: 1.6rem;
+  }
+  .navigation-bar {
+    padding: 20px;
+  }
+  .links {
+    gap: 10px;
+  }
+  .links-text {
+    padding: 10px;
+  }
+
+  .links,
+  .contact-link {
+    font-size: 1rem;
+  }
 }
