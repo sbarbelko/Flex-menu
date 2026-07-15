@@ -24,4 +24,11 @@ html {
 .contact-link {
   text-decoration: none;
   color: inherit;
+  border: 2px solid white;
+  border-radius: 5px;
+  padding: 10px 20px;
+}
+
+.contact-link:hover {
+  background-color: rgb(61, 61, 61);
 }
