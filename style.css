@@ -63,6 +63,17 @@ a {
   background-color: rgb(61, 61, 61);
 }
 
+@media screen and (max-width: 770px) {
+  .navigation-bar {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+
+  .logo,
+  .contact-link {
+    margin: 0 20px;
+  }
+}
 @media screen and (max-width: 480px) {
   .logo {
     font-size: 1.6rem;
@@ -77,6 +88,10 @@ a {
     padding: 10px;
   }
 
+  .logo,
+  .contact-link {
+    margin: 0 10px;
+  }
   .links,
   .contact-link {
     font-size: 1rem;
