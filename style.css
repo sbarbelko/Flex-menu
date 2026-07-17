@@ -32,7 +32,7 @@ a {
 }
 
 .logo {
-  font-family: "Fontdiner Swanky";
+  font-family: "Fontdiner Swanky", sans-serif;
   font-size: 1.8rem;
 }
 
